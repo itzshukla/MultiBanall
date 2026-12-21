@@ -1,3 +1,5 @@
+# © By Shashank shukla (Github = itzshukla) You are motherfucker if you Don't gives credits.
+
 import os
 import sys
 import logging

@@ -1,3 +1,5 @@
+# © By Shashank shukla (Github = itzshukla) You are motherfucker if you Don't gives credits.
+
 from decouple import config
 
 API_ID = config("API_ID", cast=int)
