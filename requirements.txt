@@ -1,3 +1,4 @@
 telethon
 python-decouple
 heroku3
+cryptg
